@@ -3,7 +3,7 @@ title: "Sequential Group-Relative Test-Time Adaptation for Closed-Loop LLM Plann
 collection: publications
 category: preprints
 permalink: /publication/2026-04-27-efficient-test-time-alignment
-excerpt: "Preprint on efficient test-time alignment for LLM-based planners using sequential trajectory grouping."
+excerpt: "Preprint on sequential group-relative test-time adaptation for closed-loop LLM planners."
 date: 2026-04-27
 venue: "Preprint"
 paperurl:
