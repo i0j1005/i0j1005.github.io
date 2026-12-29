@@ -38,4 +38,4 @@ Professional interests
 
 Preprints
 ======
-* Youngjin Park\*, Hyunjin Lim\*, and Daehee Park. "Efficient Test-Time Alignment of LLM-Based Planners via Sequential Trajectory Grouping to Bridge the Domain Gap." Preprint, 2026. \*Equal contribution.
+* Youngjin Park\*, Hyunjin Lim\*, and Daehee Park. "Sequential Group-Relative Test-Time Adaptation for Closed-Loop LLM Planners on a Single Driving Timeline." Preprint, 2026. \*Equal contribution.

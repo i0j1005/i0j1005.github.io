@@ -30,7 +30,7 @@ Internship
 
 Publications
 ======
-* Youngjin Park\*, Hyunjin Lim\*, and Daehee Park. "Sequential Grouping Enables Efficient Test-Time Alignment for Closed-Loop LLM-based Motion Planning" Preprint, 2026. 
+* Youngjin Park\*, Hyunjin Lim\*, and Daehee Park. "Sequential Group-Relative Test-Time Adaptation for Closed-Loop LLM Planners on a Single Driving Timeline" Preprint, 2026. 
 
 
 

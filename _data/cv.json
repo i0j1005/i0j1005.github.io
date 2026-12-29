@@ -90,7 +90,7 @@
   "references": [],
   "publications": [
     {
-      "name": "Efficient Test-Time Alignment of LLM-Based Planners via Sequential Trajectory Grouping to Bridge the Domain Gap",
+      "name": "Sequential Group-Relative Test-Time Adaptation for Closed-Loop LLM Planners on a Single Driving Timeline",
       "publisher": "Preprint",
       "releaseDate": "2026-04-27",
       "website": "",
